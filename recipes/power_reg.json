@@ -1,0 +1,29 @@
+{
+  "name": "Регул. РМ",
+  "title": "Регулятор мощности (РМ)",
+  "category": "other",
+  "desc": "Ручной режим регулятора мощности ТЭНа (как в HelloDistiller) с коррекцией мощности на лету кнопками ВВЕРХ/ВНИЗ или кликом по плитке в Web UI.",
+  "steps": [
+    {
+      "name": "РМ ТЭН",
+      "label": "Удержание мощности 1500 Вт (до стопа)",
+      "stepType": 1,
+      "powerW": 1500,
+      "waterMask": 3,
+      "extractValve": 255,
+      "pwmPct": 0,
+      "pwmPeriodSec": 10,
+      "endCond": 0,
+      "sensorIdx": 0,
+      "targetTempTenth": 0,
+      "durationSec": 0,
+      "deltaColTenth": 0,
+      "decShimPct": 0,
+      "minPwmPct": 0,
+      "maxStops": 0,
+      "flags": 0,
+      "auxValve": 255,
+      "auxPwmPct": 0
+    }
+  ]
+}
