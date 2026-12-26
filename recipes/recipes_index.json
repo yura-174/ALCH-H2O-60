@@ -1,0 +1,156 @@
+[
+  {
+    "file": "autoclave.json",
+    "name": "Автоклав",
+    "title": "Автоклав (стерилизация 118°C / PID)",
+    "category": "other",
+    "steps": 5
+  },
+  {
+    "file": "beer_mash.json",
+    "name": "Пивоварня",
+    "title": "Пивоварня (3 паузы + варка)",
+    "category": "beer",
+    "steps": 7
+  },
+  {
+    "file": "cheese.json",
+    "name": "Сыроварня",
+    "title": "Сыроварня (пастеризация + сыр)",
+    "category": "beer",
+    "steps": 7
+  },
+  {
+    "file": "distil_2nd.json",
+    "name": "2-й перегон",
+    "title": "Второй дробный перегон",
+    "category": "distil",
+    "steps": 6
+  },
+  {
+    "file": "distil_defl.json",
+    "name": "Дист. дефл",
+    "title": "Дистилляция с дефлегматором",
+    "category": "distil",
+    "steps": 6
+  },
+  {
+    "file": "distil_potstill.json",
+    "name": "Потстилл",
+    "title": "Потстилл (перегон браги)",
+    "category": "distil",
+    "steps": 4
+  },
+  {
+    "file": "gin_basket.json",
+    "name": "Джин",
+    "title": "Джин-корзина / Мацерация",
+    "category": "distil",
+    "steps": 5
+  },
+  {
+    "file": "grain_gos.json",
+    "name": "Развар. ГОС",
+    "title": "Разваривание зерна / ГОС",
+    "category": "beer",
+    "steps": 6
+  },
+  {
+    "file": "nbk_auto.json",
+    "name": "НБК Авто",
+    "title": "НБК (Непрерывная бражная колонна)",
+    "category": "dist",
+    "steps": 4
+  },
+  {
+    "file": "ndrf_grain.json",
+    "name": "Зерн. НДРФ",
+    "title": "Зерновой НДРФ (93–95%)",
+    "category": "rect",
+    "steps": 6
+  },
+  {
+    "file": "otgabri.json",
+    "name": "ОтГабри",
+    "title": "ОтГабриэливание (укрепление)",
+    "category": "distil",
+    "steps": 5
+  },
+  {
+    "file": "power_reg.json",
+    "name": "Регул. РМ",
+    "title": "Регулятор мощности (РМ)",
+    "category": "other",
+    "steps": 1
+  },
+  {
+    "file": "rect_2_3_15.json",
+    "name": "РК 2-3-15",
+    "title": "РК: Метод 2-3-15 без ЦП (Плевок + Оборотка)",
+    "category": "rect",
+    "steps": 8
+  },
+  {
+    "file": "rect_2_3_15_cp.json",
+    "name": "РК 2-3-15 ЦП",
+    "title": "РК: Метод 2-3-15 с ЦП (Плевок + Оборотка)",
+    "category": "rect",
+    "steps": 8
+  },
+  {
+    "file": "rect_cp.json",
+    "name": "Рект. с ЦП",
+    "title": "Ректификация с ЦП + продувка",
+    "category": "rect",
+    "steps": 6
+  },
+  {
+    "file": "rect_pb_cp.json",
+    "name": "Рект. ПБ+ЦП",
+    "title": "Ректификация с ПБ и ЦП",
+    "category": "rect",
+    "steps": 7
+  },
+  {
+    "file": "rect_sugar.json",
+    "name": "РК сахара",
+    "title": "Ректификация сахара (96.6%)",
+    "category": "rect",
+    "steps": 7
+  },
+  {
+    "file": "rect_sugar_pump1.json",
+    "name": "РК 1 насос",
+    "title": "РК сахара — 1 перистальтический насос",
+    "category": "rect",
+    "steps": 8
+  },
+  {
+    "file": "soxhlet_extract.json",
+    "name": "Сокслет Экстр",
+    "title": "Экстракция Сокслета (без перегона)",
+    "category": "dist",
+    "steps": 4
+  },
+  {
+    "file": "soxhlet_full.json",
+    "name": "Сокслет+Перег",
+    "title": "Экстракция Сокслета + перегон",
+    "category": "dist",
+    "steps": 5
+  },
+  {
+    "file": "thermostat.json",
+    "name": "Термостат",
+    "title": "Термостат / Брожение (26°C)",
+    "category": "other",
+    "steps": 1
+  },
+  {
+    "file": "whisky_bourbon.json",
+    "name": "Виски",
+    "title": "Виски / Бурбон (ароматный)",
+    "category": "distil",
+    "steps": 6
+  }
+]
