@@ -1,0 +1,29 @@
+{
+  "name": "Термостат",
+  "title": "Термостат / Брожение (26°C)",
+  "category": "other",
+  "desc": "Длительное поддержание температуры 26.0°C (брожение браги, су-вид и т.п.) до ручной остановки.",
+  "steps": [
+    {
+      "name": "Держ.26C",
+      "label": "Поддержание 26.0°C (до ручного стопа)",
+      "stepType": 4,
+      "powerW": 800,
+      "waterMask": 0,
+      "extractValve": 255,
+      "pwmPct": 0,
+      "pwmPeriodSec": 10,
+      "endCond": 0,
+      "sensorIdx": 0,
+      "targetTempTenth": 260,
+      "durationSec": 0,
+      "deltaColTenth": 0,
+      "decShimPct": 0,
+      "minPwmPct": 0,
+      "maxStops": 0,
+      "flags": 32,
+      "auxValve": 255,
+      "auxPwmPct": 0
+    }
+  ]
+}
